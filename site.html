@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surf Coffee - Кофейня в Новороссийске</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f3e6;
+            color: #333;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0, 46, 91, 0.1);
+            z-index: 100;
+        }
+        h1 {
+            color: #0a2e5a;
+            text-align: center;
+            margin: 0;
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+        }
+        h2 {
+            color: #0a2e5a;
+            border-bottom: 2px solid #0a2e5a;
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+            text-align: center;
+        }
+        nav {
+            text-align: center;
+            margin-top: 1rem;
+        }
+        nav a {
+            margin: 0 1.2rem;
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #0a2e5a;
+            text-decoration: underline;
+        }
+        section {
+            padding: 2.5rem 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        #hero {
+            text-align: center;
+            padding: 5rem 2rem;
+            background: linear-gradient(to bottom, #f8f3e6, #ffffff);
+        }
+        #hero img {
+            max-width: 220px;
+            height: auto;
+            border-radius: 50%;
+            border: 4px solid #0a2e5a;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 5px 15px rgba(10, 46, 90, 0.3);
+        }
+        #hero h2 {
+            font-size: 2.8rem;
+            border: none;
+            color: #0a2e5a;
+            margin-bottom: 1rem;
+        }
+        #hero p {
+            font-size: 1.3rem;
+            color: #555;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+        }
+        .gallery img {
+            width: 100%;
+            max-width: 280px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 3px solid #0a2e5a;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 20px rgba(10, 46, 90, 0.25);
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #0a2e5a;
+            color: white;
+            margin-top: 2rem;
+        }
+        address {
+            font-style: normal;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #0a2e5a;
+            text-align: center;
+        }
+        address p {
+            margin: 0.8rem 0;
+        }
+        #about {
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+        #about p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Surf Coffee</h1>
+        <nav>
+            <a href="#about">О нас</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+<main>
+        <section id="hero">
+            <img src="000.jpeg" alt="Логотип Surf Coffee">
+            <h2>Лучший кофе с видом на море</h2>
+            <p>Наслаждайтесь ароматным кофе и свежей выпечкой в атмосфере приморского уюта</p>
+        </section>
+
+        <section id="about">
+            <h2>О нас</h2>
+            <p>Surf Coffee - это уютная кофейня в самом сердце Новороссийска, где мы готовим самый вкусный кофе по традиционным и авторским рецептам. Мы создали место, где каждый может ощутить атмосферу морского побережья и насладиться моментом покоя.</p>
+        </section>
+
+        <section id="gallery">
+            <h2>Галерея</h2>
+            <div class="gallery">
+                <img src="image333.jpg" alt="Кофе в Surf Coffee">
+                <img src="image222.jpg" alt="Интерьер кофейни">
+                <img src="image444.jpg" alt="Десерты и выпечка">
+                <img src="image111.jpg" alt="Вид на море из кофейни">
+            </div>
+        </section>
+
+        <section id="contacts">
+            <h2>Контакты</h2>
+            <address>
+                <p><strong>Адрес:</strong> г. Новороссийск, набережная адмирала Серебрякова, 15</p>
+                <p><strong>Телефон:</strong> +7 (918) 494-00-39</p>
+                <p><strong>Часы работы:</strong> ежедневно с 8:00 до 22:00</p>
+            </address>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Surf Coffee. Все права защищены.</p>
+    </footer>
+</body>
+</html>
